@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "213184077571",
+    "project_id": "drivesafeapp-6fdfb",
+    "storage_bucket": "drivesafeapp-6fdfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213184077571:android:f88c771877b061383fd336",
+        "android_client_info": {
+          "package_name": "com.example.drivesafeapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "213184077571-nsdsdb6bb8sebi8g7hnkjr7ns8fvjid9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfBNM7FgupyT3q4VVaRr4-t20I9Q-cYdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "213184077571-nsdsdb6bb8sebi8g7hnkjr7ns8fvjid9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "213184077571-g4tboq48797srtofbqbiru0b0kp4q958.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.drivesafeapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
